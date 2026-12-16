@@ -1,5 +1,16 @@
 # Rocket Flight and Telemetry Simulator
 
+### Employer-review enhancement: numerical convergence study
+
+`convergence_study.py` measures how timestep selection affects the simplified Euler-model output. Numerical consistency is not flight-data validation.
+
+```bash
+python convergence_study.py --csv timestep-study.csv
+python -m unittest discover -s tests -v
+```
+
+**Walkthrough and evidence checklist:** [Employer demonstration](docs/EMPLOYER-DEMO.md). This is an educational demonstration, not a production deployment; manually reproduce the outcomes before claiming independent implementation.
+
 **Start here:** [Technical case study](docs/CASE-STUDY.md) · [Cloud verification](docs/VALIDATION.md) · [Reproducible demonstration](docs/DEMO-EVIDENCE.md)
 
 **Type:** Newly built educational physics/programming demo. **Not** Alexander's original academic capstone and must not be represented as such.
